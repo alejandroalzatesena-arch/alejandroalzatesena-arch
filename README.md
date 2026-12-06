@@ -7,7 +7,7 @@ Estudiante de 6to trimestre de **ADSO en SENA (Regional Quindío)** con experien
 
 ---
 
-### 🛠️ Stack Tecnológico
+###  Stack Tecnológico
 
 * **Backend & APIs:** Java, Spring Boot, Node.js, Express, Python, FastAPI, RESTful APIs, JWT, OAuth2, CORS, Swagger/OpenAPI
 * **Frontend:** Angular 17+, TypeScript, RxJS, Reactive Forms, HTML5, CSS3, Diseño Responsivo
